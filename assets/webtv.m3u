@@ -1,0 +1,141 @@
+#EXTM3U cache=2000 nocache=1 url-tvg="http://borpas.info/files/jtv.zip" tvg-shift="TZ-3" 
+
+#EXTINF:-1 group-title="Интернет-ТВ",Первый канал
+#http://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R03_OTT_CT_YARL_1TV/variant.m3u8?version=2
+#hls:http://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R03_OTT_VLG_NN_1TV/variant.m3u8?version=2
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8?version=2
+
+#EXTINF:-1,Россия 1
+#http://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia1-hd/792000_576p.m3u8
+#hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1_2/variant.m3u8?version=2&offset=-7200
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8?version=2
+
+#EXTINF:-1 aspect-ratio="16:9" tvg-name="Матч!" ,Матч ТВ
+#hls:http://rt-sth-vgrad-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA2/variant.m3u8?version=2
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8?version=2
+
+#EXTINF:-1,НТВ
+#http://rt-mos-htlive-lb.cdn.ngenix.net/hls/CH_R01_OTT_NTV/variant.m3u8?version=2
+#http://cdn.ntv.ru/ntv-msk/tracks-v3a1/mono.m3u8
+#http://cdn.ntv.ru/ntv0/tracks-v4a1/mono.m3u8
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8?version=2
+
+#EXTINF:-1,Пятый канал
+#http://rt-mos-htlive-lb.cdn.ngenix.net/hls/CH_R01_OTT_5TV/variant.m3u8?version=2
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8?version=2
+
+#EXTINF:-1 tvg-name="Культура",Россия Культура
+#http://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/kultura-hd/track_103_319a299f/chunklist.m3u8
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8?version=2
+
+#EXTINF:-1,Россия 24
+#http://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-sd/index.m3u8
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24/variant.m3u8?version=2
+
+#EXTINF:-1,Карусель
+#http://rt-mos-htlive-lb.cdn.ngenix.net/hls/CH_R01_OTT_KARUSEL/variant.m3u8?version=2
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8?version=2
+
+#EXTINF:-1,ОТР
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8?version=2
+
+#EXTINF:-1,ТВ Центр
+#http://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221_2.smil/playlist.m3u8
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8?version=2
+
+#EXTINF:-1,РЕН ТВ
+#hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_2/variant.m3u8?version=2&offset=-7200
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8?version=2
+
+#EXTINF:-1 tvg-name="Спас_ТВ",СПАС
+#hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS_2/variant.m3u8?version=2&offset=-7200
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS/variant.m3u8?version=2
+
+#EXTINF:-1,СТС
+#hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_STS_4/variant.m3u8?version=2&offset=-14400
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8?version=2
+
+#EXTINF:-1,Домашний
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8?version=2
+
+#EXTINF:-1 tvg-logo="ТВ3" ,ТВ-3
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8?version=2
+
+#EXTINF:-1,Пятница
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8?version=2
+
+#EXTINF:-1,Звезда
+#http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_sdhigh.m3u8
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8?version=2
+
+#EXTINF:-1,Мир
+#http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8?version=2
+
+#EXTINF:-1,ТНТ
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8?version=2
+
+#EXTINF:-1 tvg-name="Муз-ТВ",Муз ТВ
+#http://rt-mos-htlive-lb.cdn.ngenix.net/hls/CH_R01_OTT_MUZTV/variant.m3u8?version=2
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8?version=2
+
+#EXTINF:-1,RU TV
+#http://hls-03-video.webcaramba.com/rutv/live_480/index.m3u8
+hls:https://rutube.ru/api/play/options/b1eb8e90d7e636677b3eb73b4fcbb717/
+
+#EXTINF:-1,Ю
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8?version=2
+
+#EXTINF:-1 tvg-logo="Просвещение",Солнце
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8?version=2
+
+#EXTINF:-1,2x2
+#hls:https://rutube.ru/api/play/options/392b4686b770bae2da6bf5ac4574add5/
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8?version=2
+
+#EXTINF:-1,Че
+#hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_CHE_2/variant.m3u8?version=2&offset=-7200
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8?version=2
+
+#EXTINF:-1,РБК
+https://online-video.rbc.ru/online/rbctvhd_480p/index.m3u8
+
+#EXTINF:-1 tvg-logo="Мир" ,Мир 24
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+
+#EXTINF:-1 tvg-name="РТР Планета СНГ" tvg-shift="TZ-6",РТР-Планета
+https://streaming.goodstream.cyou/live/211.m3u8
+
+#EXTINF:-1,СТС Love
+#hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE_2/variant.m3u8?version=2&offset=-7200
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8?version=2
+
+#EXTINF:-1,Суббота!
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8?version=2
+
+#EXTINF:-1,ТНТ4
+hls:http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8?version=2
+
+#EXTINF:-1,Москва-24
+javascript:'https://player.smotrim.ru/iframe/datalive/uid/efab3cbe-a29c-45f0-9596-5cb4f1ce7fbe/sid/smotrim'.httpGet().parseJSON().data.playlist.medialist[0].sources.m3u8.auto.replace('https:','hls:https:')
+
+#EXTINF:-1,ТНТ Music
+hls:https://rutube.ru/api/play/options/5a294ae1ed12c44c7053301fb5fa9ba0/
+
+#EXTINF:-1,Europa Plus TV
+#hls:https://europaplustv.com/online
+http://31.148.48.15/Europa_Plus_HD/index.m3u8
+
+#EXTINF:-1,Bridge TV
+http://31.148.48.15/Bridge_TV/index.m3u8
+
+#EXTINF:-1 tvg-logo="-Radio" group-title="Радио" ,Вести FM
+#hls:http://player.vgtrk.com/iframe/datalive/id/52035/sid/vestifm
+#hls:http://s26881.cdn.ngenix.net/iframe/stream/live_id/52035
+https://icecast-vgtrk.cdnvideo.ru/vestifm_mp3_192kbps
+
+#EXTINF:-1 tvg-logo="-Radio" ,Маяк
+http://icecast-vgtrk.cdnvideo.ru/mayakfm_mp3_192kbps
+
+#EXTINF:-1 tvg-logo="-Radio" ,Радио России
+http://icecast.vgtrk.cdnvideo.ru/rrzonam_mp3_192kbps

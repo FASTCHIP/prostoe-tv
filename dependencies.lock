@@ -1,0 +1,13 @@
+714114bf8a56fe44f0f78b499ae7ea3bed52391313794c8abdc1b687700d42aa  https://dl.google.com/dl/android/maven2/androidx/media3/media3-common/1.9.0/media3-common-1.9.0.aar
+2337461b4ed4ec3cd32330cd530d9b471d5d45b76410f6e0d66f1331c9a0bc08  https://dl.google.com/dl/android/maven2/androidx/media3/media3-decoder/1.9.0/media3-decoder-1.9.0.aar
+8defec681a91380890ee8ae0c126ed24a4612fce6e13c1fb9e7909d943f78e08  https://dl.google.com/dl/android/maven2/androidx/media3/media3-datasource/1.9.0/media3-datasource-1.9.0.aar
+1c3e16892326cf92c63051e412baca66523710fbe3f41ca738928cd669e15dff  https://dl.google.com/dl/android/maven2/androidx/media3/media3-extractor/1.9.0/media3-extractor-1.9.0.aar
+f73cea4fe8a2bf9eb6462bfb7a547d1aaf55395d0007eed6fadb129b56927c0d  https://dl.google.com/dl/android/maven2/androidx/media3/media3-container/1.9.0/media3-container-1.9.0.aar
+9bd083eda563e9fd316128d8f271ae6a37809900874bbcc04d3100cb7892b4a4  https://dl.google.com/dl/android/maven2/androidx/media3/media3-exoplayer/1.9.0/media3-exoplayer-1.9.0.aar
+513e02fcf59be20e500ed9c74269bd5d62b087e4961146820edc1cc1678e9fad  https://dl.google.com/dl/android/maven2/androidx/media3/media3-exoplayer-hls/1.9.0/media3-exoplayer-hls-1.9.0.aar
+dfc726c8bc9d9db02e15b160f886a03bdd6dd51e88ba2de89aa74caf5e8cd181  https://repo.maven.apache.org/maven2/org/jellyfin/media3/media3-ffmpeg-decoder/1.9.0%2B1/media3-ffmpeg-decoder-1.9.0%2B1.aar
+e335cd1678426f15e04ae4f623c58b4c176572d7258c6ea64e3437cdc01e5707  https://repo.maven.apache.org/maven2/com/google/guava/guava/33.4.0-android/guava-33.4.0-android.jar
+97dc45afefe3a1e421da42b8b6e9f90491477c45fc6178203e3a5e8a05ee8553  https://dl.google.com/dl/android/maven2/androidx/annotation/annotation/1.3.0/annotation-1.3.0.jar
+8a8f81cf9b359e3f6dfa691a1e776985c061ef2f223c9b2c80753e1b458e8064  https://repo.maven.apache.org/maven2/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar
+16d77e8c443fa55fe9a6074d00445d520ca5c9f913cefdbf4828356255214e42  https://dl.google.com/dl/android/maven2/androidx/collection/collection/1.2.0/collection-1.2.0.jar
+0ce067c514a0d1049d1bebdf709e344ed3266fe9744275682937cdcb13334e9e  https://dl.google.com/dl/android/maven2/androidx/concurrent/concurrent-futures/1.1.0/concurrent-futures-1.1.0.jar

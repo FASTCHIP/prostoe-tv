@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.png binary
+assets/*.m3u -text -diff
+docs/licenses/*.txt -text -diff
